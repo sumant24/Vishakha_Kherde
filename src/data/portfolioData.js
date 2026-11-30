@@ -15,8 +15,8 @@ export const PROFILE = {
   phoneHref: 'tel:+918669662401',
   linkedinUrl: 'https://www.linkedin.com/in/vishakha-kherde-b1a7172a5/',
   linkedinLabel: 'vishakha-kherde',
-  portrait: '/images/profile.jpg',
-  heroImage: '/images/hero-lobby.jpg',
+  portrait: 'images/profile.jpg',
+  heroImage: 'images/hero-lobby.jpg',
   heroCaption: 'Featured · Office Lobby & Reception',
   heroTool: 'Revit + Enscape',
   aboutTitle: 'Architecture, built on information.',
@@ -122,17 +122,17 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/shop-1.jpg',
+        src: 'images/shop-1.jpg',
         label: 'Exterior 3D · Front Porch & Gable Massing',
         isSheet: false,
       },
       {
-        src: '/images/shop-sheet.jpg',
+        src: 'images/shop-sheet.jpg',
         label: 'Sheet A101 · Zoning, Floor Plan, Door Schedule & Elevations',
         isSheet: true,
       },
       {
-        src: '/images/shop-2.jpg',
+        src: 'images/shop-2.jpg',
         label: 'Exterior 3D · Rear & Side Elevation Study',
         isSheet: false,
       },
@@ -162,22 +162,22 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/cafe-2.jpg',
+        src: 'images/cafe-2.jpg',
         label: 'Exterior Perspective · Wrap-Around Timber Deck Seating',
         isSheet: false,
       },
       {
-        src: '/images/cafe-sheet.jpg',
+        src: 'images/cafe-sheet.jpg',
         label: 'Sheet A101 · Floor Plan, Sections 1 & 2, and 3D View',
         isSheet: true,
       },
       {
-        src: '/images/cafe-1.jpg',
+        src: 'images/cafe-1.jpg',
         label: 'Front Elevation · Symmetrical Hip Roof & Entrance',
         isSheet: false,
       },
       {
-        src: '/images/cafe-3.jpg',
+        src: 'images/cafe-3.jpg',
         label: 'Interior Render · Service Counter & Lounge Seating',
         isSheet: false,
       },
@@ -207,32 +207,32 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/rowhouse-1.jpg',
+        src: 'images/rowhouse-1.jpg',
         label: 'Exterior Perspective · G+1 Block & Arcaded Colonnade',
         isSheet: false,
       },
       {
-        src: '/images/rowhouse-2.jpg',
+        src: 'images/rowhouse-2.jpg',
         label: 'Front Elevation Render · Colonnade Rhythm & Balconies',
         isSheet: false,
       },
       {
-        src: '/images/rowhouse-3.jpg',
+        src: 'images/rowhouse-3.jpg',
         label: 'Walkway View · Covered Ground-Level Arcade',
         isSheet: false,
       },
       {
-        src: '/images/rowhouse-sheet-a101.jpg',
+        src: 'images/rowhouse-sheet-a101.jpg',
         label: 'Sheet A101 · Level 1 & 2 Floor Plans (Grids 1–21)',
         isSheet: true,
       },
       {
-        src: '/images/rowhouse-sheet-a102.jpg',
+        src: 'images/rowhouse-sheet-a102.jpg',
         label: 'Sheet A102 · Building Elevations & Overall 3D View',
         isSheet: true,
       },
       {
-        src: '/images/rowhouse-sheet-a103.jpg',
+        src: 'images/rowhouse-sheet-a103.jpg',
         label: 'Sheet A103 · Unit Plan 6 & Interior Elevations',
         isSheet: true,
       },
@@ -262,22 +262,22 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/coord-2.jpg',
+        src: 'images/coord-2.jpg',
         label: 'Clash Detective · EL vs PL Interference & Saved Viewpoints Tree',
         isSheet: true,
       },
       {
-        src: '/images/coord-1.jpg',
+        src: 'images/coord-1.jpg',
         label: 'Federated Model · Overall Multi-Storey MEP & Structure Cutaway',
         isSheet: false,
       },
       {
-        src: '/images/coord-3.jpg',
+        src: 'images/coord-3.jpg',
         label: 'Clash 5 (EL vs PL) · Conduit, Duct & Piping Crossover',
         isSheet: false,
       },
       {
-        src: '/images/coord-4.jpg',
+        src: 'images/coord-4.jpg',
         label: 'Clash 3 (PL vs FP) · Plumbing & Fire Protection Pipe Conflict',
         isSheet: false,
       },
@@ -307,22 +307,22 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/hero-lobby.jpg',
+        src: 'images/hero-lobby.jpg',
         label: 'Reception Lounge · Marble Feature Wall & Concierge Desk',
         isSheet: false,
       },
       {
-        src: '/images/lobby-2.jpg',
+        src: 'images/lobby-2.jpg',
         label: 'Lift Lobby · Gold-Veined Black Marble & Walnut Framing',
         isSheet: false,
       },
       {
-        src: '/images/lobby-3.jpg',
+        src: 'images/lobby-3.jpg',
         label: 'Stair Core · Marble Treads, Walnut Panelling & Indoor Planter',
         isSheet: false,
       },
       {
-        src: '/images/lobby-1.jpg',
+        src: 'images/lobby-1.jpg',
         label: 'Stilt Parking Entrance · Glass Vestibule & Directory Sightline',
         isSheet: false,
       },
@@ -352,17 +352,17 @@ export const PROJECTS = [
     ],
     images: [
       {
-        src: '/images/rhino-canopy.jpg',
+        src: 'images/rhino-canopy.jpg',
         label: 'Study 01 · Gridded Shell Canopy Panelization',
         isSheet: false,
       },
       {
-        src: '/images/rhino-facade.jpg',
+        src: 'images/rhino-facade.jpg',
         label: 'Study 02 · Perforated Wave Façade (Hospital Elevation)',
         isSheet: false,
       },
       {
-        src: '/images/rhino-wave.jpg',
+        src: 'images/rhino-wave.jpg',
         label: 'Study 03 · Undulating Wave Roof Pavilion',
         isSheet: false,
       },
